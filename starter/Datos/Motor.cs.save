@@ -1,0 +1,20 @@
+namespace Datos;
+
+public enum Motor
+{
+    Postgres,
+    SqlServer,
+    MySql
+}
+
+    // Clase Motor con la propiedad que indica su tipo
+    public class Motor
+    {
+        public TipoMotor Tipo { get; set; }
+
+        // Alias para mantener tu sintaxis original
+        public const TipoMotor Postgres = TipoMotor.Postgres;
+        public const TipoMotor SqlServer = TipoMotor.SqlServer;
+        public const TipoMotor MySql = TipoMotor.MySql;
+    }
+}
